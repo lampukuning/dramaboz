@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Watch</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body style="margin:0;background:black;color:white">
+
+  <video
+    id="player"
+    controls
+    playsinline
+    style="width:100%;max-height:85vh;background:black"
+  ></video>
+  
+    <div id="nextOverlay" class="next-overlay hidden">
+    <p>Lanjut ke episode berikutnya dalam <span id="countdown">5</span> detik</p>
+    <button id="cancelNext">Batal</button>
+    </div>
+
+  <div id="qualityBox" class="quality-box"></div>
+
+  <!-- 🔥 SCRIPT DIPISAH -->
+  <script src="js/watch.js"></script>
+</body>
+</html>
